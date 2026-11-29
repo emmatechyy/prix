@@ -59245,9 +59245,344 @@
    "burns": 9,
    "unpriced": 0,
    "source": "https://api.nearblocks.io/v3/intents/txns?limit=100"
+  },
+  {
+   "start": "2026-11-29T13:23:05.832Z",
+   "end": "2026-11-29T13:23:19.100Z",
+   "events": 100,
+   "deposits_usd": 214.80432845816387,
+   "withdrawals_usd": 1928.5812808904811,
+   "mints": 2,
+   "burns": 12,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:23:19.100Z",
+   "end": "2026-11-29T13:23:51.891Z",
+   "events": 100,
+   "deposits_usd": 1200.0235883091812,
+   "withdrawals_usd": 1081.730963935467,
+   "mints": 12,
+   "burns": 14,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:23:51.891Z",
+   "end": "2026-11-29T13:24:02.434Z",
+   "events": 100,
+   "deposits_usd": 35489.777900084104,
+   "withdrawals_usd": 57.538926333058775,
+   "mints": 35,
+   "burns": 3,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:24:02.434Z",
+   "end": "2026-11-29T13:24:12.578Z",
+   "events": 100,
+   "deposits_usd": 607.5593876445553,
+   "withdrawals_usd": 449.0828324747066,
+   "mints": 4,
+   "burns": 12,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:24:12.578Z",
+   "end": "2026-11-29T13:24:24.405Z",
+   "events": 100,
+   "deposits_usd": 7.34941796925709,
+   "withdrawals_usd": 4336.709355713125,
+   "mints": 2,
+   "burns": 20,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:24:24.405Z",
+   "end": "2026-11-29T13:24:54.878Z",
+   "events": 100,
+   "deposits_usd": 1512.592721952985,
+   "withdrawals_usd": 30606.92377779393,
+   "mints": 4,
+   "burns": 19,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:24:54.878Z",
+   "end": "2026-11-29T13:25:19.783Z",
+   "events": 100,
+   "deposits_usd": 560.1854215279203,
+   "withdrawals_usd": 1060.157963164478,
+   "mints": 8,
+   "burns": 8,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:25:19.783Z",
+   "end": "2026-11-29T13:25:40.901Z",
+   "events": 100,
+   "deposits_usd": 262.9224616168452,
+   "withdrawals_usd": 426.9551151248419,
+   "mints": 8,
+   "burns": 10,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:25:40.901Z",
+   "end": "2026-11-29T13:25:54.096Z",
+   "events": 100,
+   "deposits_usd": 867.8873561423845,
+   "withdrawals_usd": 522.4227559866254,
+   "mints": 7,
+   "burns": 10,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:25:54.096Z",
+   "end": "2026-11-29T13:26:12.656Z",
+   "events": 100,
+   "deposits_usd": 310.8631927877422,
+   "withdrawals_usd": 566.8193194311586,
+   "mints": 5,
+   "burns": 9,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:26:12.656Z",
+   "end": "2026-11-29T13:26:35.371Z",
+   "events": 100,
+   "deposits_usd": 660.7768783049476,
+   "withdrawals_usd": 460.3750672762051,
+   "mints": 7,
+   "burns": 9,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:26:35.371Z",
+   "end": "2026-11-29T13:27:05.200Z",
+   "events": 100,
+   "deposits_usd": 3018.322549780929,
+   "withdrawals_usd": 2801.491075809529,
+   "mints": 10,
+   "burns": 13,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:27:05.200Z",
+   "end": "2026-11-29T13:27:24.099Z",
+   "events": 100,
+   "deposits_usd": 7223.728330898983,
+   "withdrawals_usd": 2745.6342929790453,
+   "mints": 13,
+   "burns": 10,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:27:24.099Z",
+   "end": "2026-11-29T13:27:37.361Z",
+   "events": 100,
+   "deposits_usd": 2904.1533374182186,
+   "withdrawals_usd": 7182.052948841084,
+   "mints": 4,
+   "burns": 18,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:27:37.361Z",
+   "end": "2026-11-29T13:28:17.334Z",
+   "events": 100,
+   "deposits_usd": 14666.23946029263,
+   "withdrawals_usd": 11295.494598956377,
+   "mints": 10,
+   "burns": 14,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:28:17.334Z",
+   "end": "2026-11-29T13:29:04.390Z",
+   "events": 100,
+   "deposits_usd": 904.3068443133407,
+   "withdrawals_usd": 8782.537130751298,
+   "mints": 11,
+   "burns": 13,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:29:04.390Z",
+   "end": "2026-11-29T13:29:34.753Z",
+   "events": 100,
+   "deposits_usd": 7777.584194598208,
+   "withdrawals_usd": 7813.266801501965,
+   "mints": 8,
+   "burns": 16,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:29:34.753Z",
+   "end": "2026-11-29T13:30:07.886Z",
+   "events": 100,
+   "deposits_usd": 11616.768038919572,
+   "withdrawals_usd": 9413.403178833414,
+   "mints": 17,
+   "burns": 12,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:30:07.886Z",
+   "end": "2026-11-29T13:30:19.695Z",
+   "events": 100,
+   "deposits_usd": 44138.506931662036,
+   "withdrawals_usd": 2147.8314899389707,
+   "mints": 4,
+   "burns": 7,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:30:19.695Z",
+   "end": "2026-11-29T13:30:46.986Z",
+   "events": 100,
+   "deposits_usd": 27665.055399286477,
+   "withdrawals_usd": 3037.9481586735383,
+   "mints": 11,
+   "burns": 8,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:30:46.986Z",
+   "end": "2026-11-29T13:31:04.925Z",
+   "events": 100,
+   "deposits_usd": 444.9664400035497,
+   "withdrawals_usd": 24694.611398837496,
+   "mints": 5,
+   "burns": 12,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:31:04.925Z",
+   "end": "2026-11-29T13:31:31.084Z",
+   "events": 100,
+   "deposits_usd": 750.1523649088087,
+   "withdrawals_usd": 32762.87711234421,
+   "mints": 11,
+   "burns": 14,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:31:31.084Z",
+   "end": "2026-11-29T13:31:55.185Z",
+   "events": 100,
+   "deposits_usd": 999.0703378473596,
+   "withdrawals_usd": 656.323754292955,
+   "mints": 13,
+   "burns": 10,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:31:55.185Z",
+   "end": "2026-11-29T13:32:18.020Z",
+   "events": 100,
+   "deposits_usd": 427.59460039170756,
+   "withdrawals_usd": 1150.6860671527168,
+   "mints": 7,
+   "burns": 13,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:32:18.020Z",
+   "end": "2026-11-29T13:32:33.960Z",
+   "events": 100,
+   "deposits_usd": 598516.8635009275,
+   "withdrawals_usd": 193.7859888450995,
+   "mints": 19,
+   "burns": 9,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:32:33.960Z",
+   "end": "2026-11-29T13:32:49.606Z",
+   "events": 100,
+   "deposits_usd": 682903.6474223799,
+   "withdrawals_usd": 21598.59981601923,
+   "mints": 6,
+   "burns": 15,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:32:49.606Z",
+   "end": "2026-11-29T13:33:15.470Z",
+   "events": 100,
+   "deposits_usd": 661.3833381290946,
+   "withdrawals_usd": 706219.9887965553,
+   "mints": 5,
+   "burns": 20,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:33:15.470Z",
+   "end": "2026-11-29T13:33:45.737Z",
+   "events": 100,
+   "deposits_usd": 3054.631100565235,
+   "withdrawals_usd": 51201.981463073214,
+   "mints": 10,
+   "burns": 16,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:33:45.737Z",
+   "end": "2026-11-29T13:34:17.435Z",
+   "events": 100,
+   "deposits_usd": 21254.46867814787,
+   "withdrawals_usd": 23920.11311027735,
+   "mints": 11,
+   "burns": 12,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&next=%3Ccursor%3E"
+  },
+  {
+   "start": "2026-11-29T13:34:17.435Z",
+   "end": "2026-11-29T13:34:37.199Z",
+   "events": 100,
+   "deposits_usd": 334.1134169257004,
+   "withdrawals_usd": 242.65943604757197,
+   "mints": 7,
+   "burns": 14,
+   "unpriced": 0,
+   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100"
   }
  ],
  "gaps": [
+  {
+   "upper_ns": "1795958585832531151",
+   "lower_ns": "1795954573282555014",
+   "next": "eyJpbmRleCI6Niwic2hhcmQiOjcsInRpbWVzdGFtcCI6IjE3OTU5NTg1ODU4MzI1MzExNTEifQ=="
+  },
   {
    "upper_ns": "1795953796808073182",
    "lower_ns": "1795951068837846620",
@@ -60124,6 +60459,6 @@
    "next": "eyJpbmRleCI6MCwic2hhcmQiOjcsInRpbWVzdGFtcCI6IjE3OTQ2NDA0Mjg1MDYzNzM1OTUifQ=="
   }
  ],
- "high_ns": "1795954573282555014",
- "updated_at": "2026-11-29T12:16:16.127Z"
+ "high_ns": "1795959277199831544",
+ "updated_at": "2026-11-29T13:34:39.164Z"
 }
