@@ -1,17 +1,6 @@
 {
  "buckets": [
   {
-   "start": "2026-11-05T20:59:22.196Z",
-   "end": "2026-11-05T20:59:57.953Z",
-   "events": 100,
-   "deposits_usd": 1781.9092304118526,
-   "withdrawals_usd": 68398.88596793977,
-   "mints": 4,
-   "burns": 15,
-   "unpriced": 0,
-   "source": "https://api.nearblocks.io/v3/intents/txns?limit=100&before_ts=1793912400000000000"
-  },
-  {
    "start": "2026-11-05T23:59:07.381Z",
    "end": "2026-11-05T23:59:46.471Z",
    "events": 100,
@@ -95617,5 +95606,5 @@
   }
  ],
  "high_ns": "1796915808652591930",
- "updated_at": "2026-12-10T20:20:04.741Z"
+ "updated_at": "2026-12-10T21:45:37.020Z"
 }
